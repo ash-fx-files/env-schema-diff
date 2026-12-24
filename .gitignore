@@ -1,0 +1,6 @@
+# local ignores - ash-fx-files
+node_modules/
+dist/
+.vscode/
+.env.*.local
+*.log
