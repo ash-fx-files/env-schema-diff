@@ -1,0 +1,1 @@
+Validates JSON lines of runtime env keys against a required schema template, outputting a unified diff and exiting non-zero on missing keys.
